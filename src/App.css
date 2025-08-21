@@ -1,0 +1,38 @@
+/* App.css */
+.app {
+  min-height: 100vh;
+  background-color: #111827; /* abu gelap */
+  color: white;
+  padding: 600px; 
+  font-family: sans-serif;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.card {
+  flex: 1 1 300px;
+  min-height: 250px; /* samain tinggi */
+  background: #1f2937;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+
+.card:hover {
+  background: #374151; /* lebih terang saat hover */
+  transform: translateY(-6px);
+}
